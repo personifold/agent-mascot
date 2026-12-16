@@ -27,3 +27,5 @@ describe. It works with any model provider the AI SDK supports.
 
 Kagzi is CC BY 4.0: keep the credit line `Mascot: Kagzi by Personifold (https://personifold.com/free-mascot)` in
 your app.
+
+Example code, not compiled in CI.
